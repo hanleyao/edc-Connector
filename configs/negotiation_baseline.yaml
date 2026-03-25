@@ -1,0 +1,19 @@
+experiment_id: exp001  
+scenario: negotiation_baseline  
+repeat: 3   
+output_dir: results/local/exp001
+
+provider_management_url: http://localhost:19193/management
+consumer_management_url: http://localhost:29193/management
+api_key: password
+
+request_timeout_s: 30  #单次 HTTP 请求最多等 30 秒
+poll_interval_s: 2    #轮询一次状态后，等 2 秒再查下一次。
+poll_timeout_s: 120    #整个轮询过程最多等 120 秒
+
+asset_template_path: transfer/transfer-01-negotiation/resources/create-asset.json
+policy_template_path: transfer/transfer-01-negotiation/resources/create-policy.json
+contract_definition_template_path: transfer/transfer-01-negotiation/resources/create-contract-definition.json
+
+dataset_request_template_path: advanced/advanced-01-open-telemetry/resources/get-dataset.json
+negotiation_template_path: advanced/advanced-01-open-telemetry/resources/negotiate-contract.json

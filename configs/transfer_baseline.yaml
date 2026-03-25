@@ -1,0 +1,22 @@
+experiment_id: exp002
+scenario: transfer_baseline
+repeat: 3
+output_dir: results/local/exp002
+
+provider_management_url: http://localhost:19193/management
+consumer_management_url: http://localhost:29193/management
+api_key: password
+
+request_timeout_s: 30
+poll_interval_s: 2
+poll_timeout_s: 180
+
+data_size_mb: 1
+
+asset_template_path: transfer/transfer-01-negotiation/resources/create-asset.json
+policy_template_path: transfer/transfer-01-negotiation/resources/create-policy.json
+contract_definition_template_path: transfer/transfer-01-negotiation/resources/create-contract-definition.json
+
+dataset_request_template_path: advanced/advanced-01-open-telemetry/resources/get-dataset.json
+negotiation_template_path: advanced/advanced-01-open-telemetry/resources/negotiate-contract.json
+transfer_template_path: advanced/advanced-01-open-telemetry/resources/start-transfer.json

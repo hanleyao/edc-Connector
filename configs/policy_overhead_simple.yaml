@@ -1,0 +1,23 @@
+experiment_id: exp003
+scenario: policy_overhead
+repeat: 3
+output_dir: results/local/exp003
+
+provider_management_url: http://localhost:19193/management
+consumer_management_url: http://localhost:29193/management
+api_key: password
+
+request_timeout_s: 30
+poll_interval_s: 2
+poll_timeout_s: 120
+
+policy_mode: simple 
+
+asset_template_path: transfer/transfer-01-negotiation/resources/create-asset.json
+contract_definition_template_path: transfer/transfer-01-negotiation/resources/create-contract-definition.json
+dataset_request_template_path: advanced/advanced-01-open-telemetry/resources/get-dataset.json
+negotiation_template_path: advanced/advanced-01-open-telemetry/resources/negotiate-contract.json
+
+policy_template_none_path: docs/policy_templates/policy_none.json
+policy_template_simple_path: transfer/transfer-01-negotiation/resources/create-policy.json
+policy_template_medium_path: docs/policy_templates/policy_medium.json
